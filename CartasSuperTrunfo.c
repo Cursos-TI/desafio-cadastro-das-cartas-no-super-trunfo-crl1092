@@ -17,11 +17,11 @@ int main() {
     //sistema de cadrastamento da primeira carta;
 
     printf("digite o código de sua primeira carta: (exemplo: A01.) \n");
-    scanf("%s", codigo1);
+    scanf("%3s", codigo1);
     printf("digite o código de seu estado escolhido para sua primeira carta: (exemolo: A,B,C.)\n");
     scanf(" %c", &estado1);
     printf("digite o nome da sua cidade escolhida para sua primeira carta: (exemplo: Recife.)\n");
-    scanf("%s", cidade1);
+    scanf("%49s", cidade1);
     printf("qual o numero de população total da cidade escolhida para sua primeira carta? (somente numeros)\n");
     scanf("%d", &populacao1);
     printf("qual a área total da sua cidade escolhida para sua primeira carta? \n");
@@ -36,11 +36,11 @@ int main() {
     // sistema de cadrastamento da segunda carta;
 
     printf("digite o código de sua segunda carta: (exemplo: B02.) \n");
-    scanf("%s", codigo2);
+    scanf("%3s", codigo2);
     printf("digite o código de seu estado escolhido para sua segunda carta: (exemolo: B,C,D.)\n");
     scanf(" %c", &estado2);
     printf("digite o nome da sua cidade escolhida para sua segunda carta: (exemplo: Goiás.)\n");
-    scanf("%s", cidade2);
+    scanf("%49s", cidade2);
     printf("qual o numero de população total da cidade escolhida para sua segunda carta? (somente numeros)\n");
     scanf("%d", &populacao2);
     printf("qual a área total da sua cidade escolhida para sua segunda carta? \n");
@@ -57,8 +57,8 @@ int main() {
     printf("O código do estado escolhido na sua primeira carta é: %c\n\n", estado1);
     printf("O nome da cidade escolhida da sua primeira carta é: %s\n\n", cidade1);
     printf("A população total da sua primeira cidade escolhida é de: %d habitantes.\n\n", populacao1);
-    printf("A area total da sua primeira cidade escolhida é de: %f km²\n\n", area1);
-    printf("O PIB total da sua primeira cidade escolhida é de: %f\n\n", PIB1);
+    printf("A area total da sua primeira cidade escolhida é de: %.2f km²\n\n", area1);
+    printf("O PIB total da sua primeira cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB1);
     printf("A sua primeira cidade tem o número de: %d pontos turisticos\n\n", pontos_turisticos1);
 
     // exibindo informações da segunda carta com espaco entre as linhas pois achei que seria mais bonitinho;
@@ -68,7 +68,9 @@ int main() {
     printf("O código do estado escolhido na sua segunda carta é: %c\n\n", estado2);
     printf("O nome da cidade escolhida da sua segunda carta é: %s\n\n", cidade2);
     printf("A população total da sua segunda cidade escolhida é de: %d habitantes.\n\n", populacao2);
-    printf("A area total da sua segunda cidade escolhida é de: %f km²\n\n", area2);
-    printf("O PIB total da sua segunda cidade escolhida é de: %f\n\n", PIB2);
+    printf("A area total da sua segunda cidade escolhida é de: %.2f km²\n\n", area2);
+    printf("O PIB total da sua segunda cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB2);
     printf("A sua segunda cidade tem o número de: %d pontos turisticos\n\n", pontos_turisticos2);
+
+    //Foi aplicado algumas recomendações para o bom funcionamento do meu código!
 }
