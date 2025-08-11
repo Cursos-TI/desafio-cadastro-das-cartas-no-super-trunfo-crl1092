@@ -21,12 +21,13 @@ int main() {
     printf("digite o código de seu estado escolhido para sua primeira carta: (exemolo: A,B,C.)\n");
     scanf(" %c", &estado1);
     printf("digite o nome da sua cidade escolhida para sua primeira carta: (exemplo: Recife.)\n");
-    scanf("%49s", cidade1);
+    getchar();
+    fgets(cidade1, 50, stdin),
     printf("qual o numero de população total da cidade escolhida para sua primeira carta? (somente numeros)\n");
     scanf("%d", &populacao1);
     printf("qual a área total da sua cidade escolhida para sua primeira carta? \n");
     scanf("%f", &area1);
-    printf("qual o PIB total da cidade escolhida para sua primeira carta? \n");
+    printf("qual o PIB total da cidade escolhida para sua primeira carta? (em reais, somente numeros.) \n");
     scanf("%f", &PIB1);
     printf("quantos pontos turisticos tem ma cidade escolhida para sua primeira carta? \n");
     scanf("%d", &pontos_turisticos1);
@@ -46,12 +47,13 @@ int main() {
     printf("digite o código de seu estado escolhido para sua segunda carta: (exemolo: B,C,D.)\n");
     scanf(" %c", &estado2);
     printf("digite o nome da sua cidade escolhida para sua segunda carta: (exemplo: Goiás.)\n");
-    scanf("%49s", cidade2);
+    getchar();
+    fgets(cidade2, 50, stdin);
     printf("qual o numero de população total da cidade escolhida para sua segunda carta? (somente numeros)\n");
     scanf("%d", &populacao2);
     printf("qual a área total da sua cidade escolhida para sua segunda carta? \n");
     scanf("%f", &area2);
-    printf("qual o PIB total da cidade escolhida para sua segunda carta? \n");
+    printf("qual o PIB total da cidade escolhida para sua segunda carta? (em reais, somente numeros.) \n");
     scanf("%f", &PIB2);
     printf("quantos pontos turisticos tem ma cidade escolhida para sua segunda carta? \n");
     scanf("%d", &pontos_turisticos2);
