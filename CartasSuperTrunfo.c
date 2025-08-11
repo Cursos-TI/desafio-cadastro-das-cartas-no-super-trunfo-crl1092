@@ -22,13 +22,15 @@ int main() {
     scanf(" %c", &estado1);
     printf("digite o nome da sua cidade escolhida para sua primeira carta: (exemplo: Recife.)\n");
     getchar();
-    fgets(cidade1, 50, stdin),
+    fgets(cidade1, 50, stdin);
     printf("qual o numero de população total da cidade escolhida para sua primeira carta? (somente numeros)\n");
     scanf("%d", &populacao1);
     printf("qual a área total da sua cidade escolhida para sua primeira carta? \n");
     scanf("%f", &area1);
+    getchar();
     printf("qual o PIB total da cidade escolhida para sua primeira carta? (em reais, somente numeros.) \n");
     scanf("%f", &PIB1);
+    getchar();
     printf("quantos pontos turisticos tem ma cidade escolhida para sua primeira carta? \n");
     scanf("%d", &pontos_turisticos1);
 	
@@ -51,16 +53,20 @@ int main() {
     fgets(cidade2, 50, stdin);
     printf("qual o numero de população total da cidade escolhida para sua segunda carta? (somente numeros)\n");
     scanf("%d", &populacao2);
+    getchar();
     printf("qual a área total da sua cidade escolhida para sua segunda carta? \n");
     scanf("%f", &area2);
+    getchar();    
     printf("qual o PIB total da cidade escolhida para sua segunda carta? (em reais, somente numeros.) \n");
     scanf("%f", &PIB2);
+    getchar();
     printf("quantos pontos turisticos tem ma cidade escolhida para sua segunda carta? \n");
     scanf("%d", &pontos_turisticos2);
 
     // sistema de criação dos numeros referentes ao pib per capta e densidade populacional da segunda carta:
 
-    pib_per_capta2 = PIB1 / (float)populacao2;
+    pib_per_capta2 = PIB2 / (float)populacao2;
+
     densidade2 = (float)populacao2 / area2;
 
     // exibindo informações da primeira carta com espaco entre as linhas pois achei que seria mais bonitinho;
@@ -85,7 +91,7 @@ int main() {
     printf("A area total da sua segunda cidade escolhida é de: %.2f km²\n\n", area2);
     printf("O PIB total da sua segunda cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB2 / 1000000000.0); //tentariva de correção na exibição do valor em bilhões de reais;
     printf("A sua segunda cidade tem o número de: %d pontos turisticos\n\n", pontos_turisticos2);
-     printf("A sua segunda carta tem a densidade populacional de: %.2f\n\n", densidade2);
+    printf("A sua segunda carta tem a densidade populacional de: %.2f\n\n", densidade2);
     printf("A sua segunda carta tem o pib per capta no valor de: %.2f\n\n", pib_per_capta2);
     //Foi aplicado algumas recomendações para o bom funcionamento do meu código!
 }
