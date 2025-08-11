@@ -58,7 +58,7 @@ int main() {
     printf("O nome da cidade escolhida da sua primeira carta é: %s\n\n", cidade1);
     printf("A população total da sua primeira cidade escolhida é de: %d habitantes.\n\n", populacao1);
     printf("A area total da sua primeira cidade escolhida é de: %.2f km²\n\n", area1);
-    printf("O PIB total da sua primeira cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB1);
+    printf("O PIB total da sua primeira cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB1 / 1000000000.0);
     printf("A sua primeira cidade tem o número de: %d pontos turisticos\n\n", pontos_turisticos1);
 
     // exibindo informações da segunda carta com espaco entre as linhas pois achei que seria mais bonitinho;
@@ -69,7 +69,7 @@ int main() {
     printf("O nome da cidade escolhida da sua segunda carta é: %s\n\n", cidade2);
     printf("A população total da sua segunda cidade escolhida é de: %d habitantes.\n\n", populacao2);
     printf("A area total da sua segunda cidade escolhida é de: %.2f km²\n\n", area2);
-    printf("O PIB total da sua segunda cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB2);
+    printf("O PIB total da sua segunda cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB2 / 1000000000.0);
     printf("A sua segunda cidade tem o número de: %d pontos turisticos\n\n", pontos_turisticos2);
 
     //Foi aplicado algumas recomendações para o bom funcionamento do meu código!
