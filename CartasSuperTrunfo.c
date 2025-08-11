@@ -12,7 +12,7 @@ int main() {
     char cidade1[50];
     char cidade2[50];
     int populacao1,populacao2, pontos_turisticos1,pontos_turisticos2;
-    float PIB1,PIB2,area1,area2;
+    float PIB1,PIB2,area1,area2,pib_per_capta1,pib_per_capta2,densidade1,densidade2;
 
     //sistema de cadrastamento da primeira carta;
 
@@ -33,6 +33,12 @@ int main() {
 	
     printf("\n"); // quebra de linha para deixar bonitinho.
     
+    // sistema de criação dos numeros referentes ao pib per capta e densidade populacional da primeira carta:
+
+    pib_per_capta1 = PIB1 / (float)populacao1;
+
+    densidade1 = (float)populacao1 / area1;
+
     // sistema de cadrastamento da segunda carta;
 
     printf("digite o código de sua segunda carta: (exemplo: B02.) \n");
@@ -50,6 +56,11 @@ int main() {
     printf("quantos pontos turisticos tem ma cidade escolhida para sua segunda carta? \n");
     scanf("%d", &pontos_turisticos2);
 
+    // sistema de criação dos numeros referentes ao pib per capta e densidade populacional da segunda carta:
+
+    pib_per_capta2 = PIB1 / (float)populacao2;
+    densidade2 = (float)populacao2 / area2;
+
     // exibindo informações da primeira carta com espaco entre as linhas pois achei que seria mais bonitinho;
 
     printf("carta1: \n\n");
@@ -58,9 +69,10 @@ int main() {
     printf("O nome da cidade escolhida da sua primeira carta é: %s\n\n", cidade1);
     printf("A população total da sua primeira cidade escolhida é de: %d habitantes.\n\n", populacao1);
     printf("A area total da sua primeira cidade escolhida é de: %.2f km²\n\n", area1);
-    printf("O PIB total da sua primeira cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB1 / 1000000000.0);
+    printf("O PIB total da sua primeira cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB1 / 1000000000.0); //tentariva de correção na exibição do valor em bilhões de reais;
     printf("A sua primeira cidade tem o número de: %d pontos turisticos\n\n", pontos_turisticos1);
-
+    printf("A sua primeira carta tem a densidade populacional de: %.2f\n\n", densidade1);
+    printf("A sua primeira carta tem o pib per capta no valor de: %.2f\n\n", pib_per_capta1);
     // exibindo informações da segunda carta com espaco entre as linhas pois achei que seria mais bonitinho;
 
     printf("carta2: \n\n");
@@ -69,8 +81,9 @@ int main() {
     printf("O nome da cidade escolhida da sua segunda carta é: %s\n\n", cidade2);
     printf("A população total da sua segunda cidade escolhida é de: %d habitantes.\n\n", populacao2);
     printf("A area total da sua segunda cidade escolhida é de: %.2f km²\n\n", area2);
-    printf("O PIB total da sua segunda cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB2 / 1000000000.0);
+    printf("O PIB total da sua segunda cidade escolhida é de: %.2f bilhões de reais.\n\n", PIB2 / 1000000000.0); //tentariva de correção na exibição do valor em bilhões de reais;
     printf("A sua segunda cidade tem o número de: %d pontos turisticos\n\n", pontos_turisticos2);
-
+     printf("A sua segunda carta tem a densidade populacional de: %.2f\n\n", densidade2);
+    printf("A sua segunda carta tem o pib per capta no valor de: %.2f\n\n", pib_per_capta2);
     //Foi aplicado algumas recomendações para o bom funcionamento do meu código!
 }
