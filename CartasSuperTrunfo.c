@@ -11,9 +11,9 @@ int main() {
     char codigo2[4];
     char cidade1[50];
     char cidade2[50];
-    int populacao1,populacao2, pontos_turisticos1,pontos_turisticos2;
-    float PIB1,PIB2,area1,area2,pib_per_capta1,pib_per_capta2,densidade1,densidade2;
-
+    int pontos_turisticos1,pontos_turisticos2;
+    float PIB1,PIB2,area1,area2,pib_per_capta1,pib_per_capta2,densidade1,densidade2,super_poder1,super_poder2;
+    unsigned long int populacao1,populacao2;
     //sistema de cadrastamento da primeira carta;
 
     printf("digite o código de sua primeira carta: (exemplo: A01.) \n");
@@ -94,4 +94,23 @@ int main() {
     printf("A sua segunda carta tem a densidade populacional de: %.2f\n\n", densidade2);
     printf("A sua segunda carta tem o pib per capta no valor de: %.2f\n\n", pib_per_capta2);
     //Foi aplicado algumas recomendações para o bom funcionamento do meu código!
+
+    // sistema de implementação do calculo do super poder:
+
+    super_poder1 = (float)populacao1 + area1 + PIB1 + (float)pontos_turisticos1 + pib_per_capta1 + (1/densidade1);
+    super_poder2 = (float)populacao2 + area2 + PIB2 + (float)pontos_turisticos2 + pib_per_capta2 + (1/densidade2);
+
+    // sistema de comparação entre as cartas;
+
+    printf("..............Comparação de cartas! Se o resultado for igual a: 1, a sua primeira carta venceu. Se for igual a 0, sua segunda carta venceu!.............\n\n");
+
+    printf("população: %d\n\n",populacao1 > populacao2);
+    printf("Area: %d\n\n",area1 > area2);
+    printf("Pib: %d\n\n", PIB1 > PIB2);
+    printf("Pontos turisticos: %d\n\n", pontos_turisticos1 > pontos_turisticos2);
+    printf("Densidade populacional: %d\n\n", densidade1 < densidade2);
+    printf("Pib per capta: %d\n\n", pib_per_capta1 > pib_per_capta2);
+    printf("Super porder: %d\n\n", super_poder1 > super_poder2);
+    return 0;
 }
+
